@@ -111,3 +111,7 @@ python -m unittest discover tests
 ```
 
 The tests work only in a new temporary folder. They need no extra packages.
+
+## Licence
+
+MIT. See `LICENSE`. The tool deletes files for good: read the preview before you switch it on.
